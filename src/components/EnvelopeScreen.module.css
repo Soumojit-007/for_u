@@ -1,0 +1,36 @@
+.container {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at center, #1a1a2e 0%, #050510 100%);
+  z-index: 10;
+}
+
+.envelopeWrapper {
+  text-align: center;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.envelopeImg {
+  max-width: 600px;
+  width: 80vw;
+  border-radius: 20px;
+  box-shadow: 0 0 50px rgba(212, 175, 55, 0.2);
+  transition: box-shadow 0.5s ease;
+}
+
+.envelopeWrapper:hover .envelopeImg {
+  box-shadow: 0 0 80px rgba(212, 175, 55, 0.4);
+}
+
+.instruction {
+  margin-top: 30px;
+  color: var(--soft-gold);
+  font-family: 'Cinzel', serif;
+  font-size: 1.5rem;
+  letter-spacing: 4px;
+  animation: pulse 2s infinite;
+}
