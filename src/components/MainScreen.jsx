@@ -72,7 +72,7 @@ export default function MainScreen() {
         animate={{ opacity: 1 }}
         transition={{ delay: 4, duration: 5 }}
       >
-        <h1 className={styles.mainTitle}>HAPPY BIRTHDAY</h1>
+        <h2 className={styles.mainTitle}>HAPPY BIRTHDAY</h2>
         <div className={styles.poem}>
           {poemLines.map((line, idx) => (
             <motion.p
